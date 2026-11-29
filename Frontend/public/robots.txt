@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://giridurgapestcontrols.co.in/sitemap.xml
